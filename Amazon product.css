@@ -1,0 +1,604 @@
+
+
+/* #region fonts */
+@font-face {
+  font-family: 'sen-regular';
+  src: url('fonts/Sen-Regular.ttf') format('truetype');
+}
+@font-face {
+  font-family: 'sen-medium';
+  src: url('fonts/Sen-Medium.ttf') format('truetype');
+}
+@font-face {
+  font-family: 'sen-bold';
+  src: url('fonts/Sen-Bold.ttf') format('truetype');
+}
+/* #endregion fonts */
+
+@media (min-width: 671px) {
+    body{
+        box-sizing: border-box;
+        margin: 0;
+        font-family: 'sen-medium';
+        overflow-x: hidden;
+        /* width: 648px; */
+        height: 3000px;
+    }    
+    .header{
+        display: flex;
+        flex-direction: column;
+        width: 100%;
+    }
+    .logo{
+        background-color: #131921;
+        display: flex;
+        justify-content: center;
+    }
+    .logo img{
+        width: 20%;
+        padding: 20px 0 10px 0;
+    }
+    .second-row{
+        background-color: #131921;
+        color: white;
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        padding: 0 10px 20px 10px;
+        /* width: 100%; */
+    }
+    .back-button{
+        padding: 0 0px 0 10px;
+    }
+    .search-container{
+        display: flex;
+        flex-direction: row;
+        border-radius: 10px;
+        overflow: hidden;
+        margin-right: 20px;
+    }
+    .search-box{
+        padding: 5px 5px 5px 10px;
+        font-size: 1.2rem;
+        /* font-weight: bold; */
+        width: 470px;
+        border: none;
+    }
+    .search-button{
+        padding: 15px;
+        border: none;
+        background-color: rgb(238, 184, 118);
+    }
+    .ad-row img{
+        width: 100%;
+    }
+    .pd-first-row{
+        display: flex;
+        justify-content: space-between;
+        padding: 10px 15px 0 15px;
+    }
+    .visit a{
+        text-decoration: none;
+        color: #3c6dae;
+        font-size: 1.2rem;
+    }
+    .ratings{
+        display: flex;
+        flex-direction: row;
+        gap: 5px;
+        align-items: center;
+    }
+    .ratings-number{
+        font-size: 1.1rem;
+        width: fit-content;
+        display: flex;
+    }
+    .phone-name{
+        display: flex;
+        flex-direction: column;
+        margin-top: 20px;
+        padding: 0 15px;
+    }
+    .phone-name p{
+        /* line-height: 0px; */
+        font-size: 1.7rem;
+    }
+    .phone-name p:last-child{
+        font-size: 1.1rem;
+        margin-top: 0;
+    }
+    .iphone-pic{
+        display: flex;
+        justify-content: center;
+        margin-top: 10px;
+        height: fit-content;
+    }
+    .pic-bottom{
+        display: flex;
+        align-items: end;
+        justify-content: space-between;
+        padding: 0 15px 0 15px;
+        border-bottom: 2px solid gray;
+        padding-bottom: 20px;
+    }
+    .dot{
+        font-size: 5rem;
+        display: flex;
+        justify-content: center;
+        margin: 0 auto;
+    }
+    .icons{
+        padding-bottom: 15px;
+    }
+
+    /* <---------------- color option  ---------------- */
+
+    .color-option{
+        height: fit-content;  
+        border-bottom: 2px solid grey; 
+        padding: 20px 20px 30px 20px;
+        overflow-x:scroll;
+    }
+    .color-name{
+        font-size: 1.2rem;
+        padding-bottom: 20px;
+    }
+    .color-boxes{
+        display: flex;
+        flex-direction: row;
+        gap: 20px;
+        width: 1000px;
+    }
+    .graphite, .purple, .silver, .grey{
+        border: 4px solid rgb(33, 49, 103);
+        border-radius: 15px;
+        overflow: hidden;
+        padding: 10px 0 0 0;
+        width: 200px;
+        height: 250px;
+        cursor: pointer;
+    }
+    .graphite img, .purple img, .silver img, .grey img{
+        height: 180px;
+        display: flex;
+        margin: 0 auto;
+    }
+    .pic-subtitle{
+        border-top: 2px solid grey;
+        margin: 15px 0 0 0px;
+        height: 50px;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        font-size: 1.3rem;
+        font-family: 'sen-bold';
+    }
+
+    /* <---------------- storage option  ---------------- */
+
+    .storage-option{
+        height: fit-content;  
+        border-bottom: 2px solid grey; 
+        padding: 20px 20px 30px 20px;
+        overflow-x: scroll;
+    }
+    .storage-name{
+        font-size: 1.2rem;
+        padding-bottom: 20px;
+    }
+    .storage-boxes{
+        display: flex;
+        flex-direction: row;
+        gap: 20px;
+        width: 1000px;
+    }
+    .storage-size{
+        border: 4px solid rgb(33, 49, 103);
+        border-radius: 15px;
+        overflow: hidden;
+        padding: 10px 0 0 0;
+        width: 200px;
+        height: 150px;
+        cursor: pointer;
+    }
+    .storage-number{
+        font-size: 1.3rem;
+        font-family: 'sen-bold';
+        margin-left: 20px;
+    }
+    .storage-subtitle{
+        border-top: 2px solid grey;
+        margin: 15px 0 0 0px;
+        padding: 10px 0 0 20px;
+        /* height: 50px; */
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        /* align-items: center; */
+        font-size: 1.3rem;
+        font-family: 'sen-bold';
+        line-height: 0px;
+    }
+
+    /* <---------------- product-information ---------------- */
+    .product-information{
+        border: 2px solid #5b5e62c0;
+        border-radius: 7px;
+        margin: 20px 10px;
+        padding: 20px 20px;
+        display: flex;
+        flex-direction: column;
+    }
+    .pi-first-row{
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        height: 40px;
+    }
+    .Refurbished{
+        font-family: 'sen-bold';
+        font-size: 1.3rem;
+    }
+    .price-row{
+        display: flex;
+        font-size: 2.5rem;
+        gap: 10px;
+        margin-top: 15px;
+    }
+    .price-row p{
+        margin: 0;
+    }
+    .price-row p:first-child{
+        color: red;
+        font-family: 'segoe ui';
+        font-size: 2.4rem;
+    }
+    .delivery{
+        margin-top: 40px;
+        font-size: 1.4rem;
+        display: flex;
+        flex-direction: column;
+        gap: 20px;
+    }
+    .deliver-icon{
+        display: flex;
+        height: 30px;
+        align-items: center;
+        gap: 10px;
+        margin-top: 20px;
+    }
+    .stock{
+        color: green;
+        margin-top: 40px;
+        font-size: 1.4rem;
+        /* margin-left: 20px; */
+    }
+    .quantity-container{
+        display: flex;
+        justify-content: space-between;
+        margin-top: 30px;
+        font-size: 1.6rem;
+        border: 2px solid grey;
+        border-radius: 10px;
+        overflow: hidden;
+        padding: 10px;
+    }
+    #quantity{
+        border: none;
+    }
+    .button-container{
+        margin-top: 50px;
+        margin-bottom: 20px;
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        gap: 20px;
+    }
+    .button-container button{
+        border: none;
+        width: 80%;
+        padding: 20px;
+        font-size: 1.4rem;
+        border-radius: 40px;
+        background-color: orange;
+        font-family: 'sen-medium';
+    }
+    .button-container button:first-child{
+        background-color: rgb(255, 255, 0);
+    }
+}
+@media (max-width: 670px) {
+    body{
+        box-sizing: border-box;
+        margin: 0;
+        font-family: 'sen-medium';
+        overflow-x: hidden;
+        width: 648px;
+        height: 3000px;
+    }    
+    .header{
+        display: flex;
+        flex-direction: column;
+        width: 100%;
+    }
+    .logo{
+        background-color: #131921;
+        display: flex;
+        justify-content: center;
+    }
+    .logo img{
+        width: 20%;
+        padding: 20px 0 10px 0;
+    }
+    .second-row{
+        background-color: #131921;
+        color: white;
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        padding: 0 10px 20px 10px;
+        /* width: 100%; */
+    }
+    .back-button{
+        padding: 0 0px 0 10px;
+    }
+    .search-container{
+        display: flex;
+        flex-direction: row;
+        border-radius: 10px;
+        overflow: hidden;
+        margin-right: 20px;
+    }
+    .search-box{
+        padding: 5px 5px 5px 10px;
+        font-size: 1.2rem;
+        /* font-weight: bold; */
+        width: 470px;
+        border: none;
+    }
+    .search-button{
+        padding: 15px;
+        border: none;
+        background-color: rgb(238, 184, 118);
+    }
+    .ad-row img{
+        width: 100%;
+    }
+    .pd-first-row{
+        display: flex;
+        justify-content: space-between;
+        padding: 10px 15px 0 15px;
+    }
+    .visit a{
+        text-decoration: none;
+        color: #3c6dae;
+        font-size: 1.2rem;
+    }
+    .ratings{
+        display: flex;
+        flex-direction: row;
+        gap: 5px;
+        align-items: center;
+    }
+    .ratings-number{
+        font-size: 1.1rem;
+        width: fit-content;
+        display: flex;
+    }
+    .phone-name{
+        display: flex;
+        flex-direction: column;
+        margin-top: 20px;
+        padding: 0 15px;
+    }
+    .phone-name p{
+        /* line-height: 0px; */
+        font-size: 1.7rem;
+    }
+    .phone-name p:last-child{
+        font-size: 1.1rem;
+        margin-top: 0;
+    }
+    .iphone-pic{
+        display: flex;
+        justify-content: center;
+        margin-top: 10px;
+        height: fit-content;
+    }
+    .pic-bottom{
+        display: flex;
+        align-items: end;
+        justify-content: space-between;
+        padding: 0 15px 0 15px;
+        border-bottom: 2px solid gray;
+        padding-bottom: 20px;
+    }
+    .dot{
+        font-size: 5rem;
+        display: flex;
+        justify-content: center;
+        margin: 0 auto;
+    }
+    .icons{
+        padding-bottom: 15px;
+    }
+
+    /* <---------------- color option  ---------------- */
+
+    .color-option{
+        height: fit-content;  
+        border-bottom: 2px solid grey; 
+        padding: 20px 20px 30px 20px;
+        overflow-x:scroll;
+    }
+    .color-name{
+        font-size: 1.2rem;
+        padding-bottom: 20px;
+    }
+    .color-boxes{
+        display: flex;
+        flex-direction: row;
+        gap: 20px;
+        width: 1000px;
+    }
+    .graphite, .purple, .silver, .grey{
+        border: 4px solid rgb(33, 49, 103);
+        border-radius: 15px;
+        overflow: hidden;
+        padding: 10px 0 0 0;
+        width: 200px;
+        height: 250px;
+        cursor: pointer;
+    }
+    .graphite img, .purple img, .silver img, .grey img{
+        height: 180px;
+        display: flex;
+        margin: 0 auto;
+    }
+    .pic-subtitle{
+        border-top: 2px solid grey;
+        margin: 15px 0 0 0px;
+        height: 50px;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        font-size: 1.3rem;
+        font-family: 'sen-bold';
+    }
+
+    /* <---------------- storage option  ---------------- */
+
+    .storage-option{
+        height: fit-content;  
+        border-bottom: 2px solid grey; 
+        padding: 20px 20px 30px 20px;
+        overflow-x: scroll;
+    }
+    .storage-name{
+        font-size: 1.2rem;
+        padding-bottom: 20px;
+    }
+    .storage-boxes{
+        display: flex;
+        flex-direction: row;
+        gap: 20px;
+        width: 1000px;
+    }
+    .storage-size{
+        border: 4px solid rgb(33, 49, 103);
+        border-radius: 15px;
+        overflow: hidden;
+        padding: 10px 0 0 0;
+        width: 200px;
+        height: 150px;
+        cursor: pointer;
+    }
+    .storage-number{
+        font-size: 1.3rem;
+        font-family: 'sen-bold';
+        margin-left: 20px;
+    }
+    .storage-subtitle{
+        border-top: 2px solid grey;
+        margin: 15px 0 0 0px;
+        padding: 10px 0 0 20px;
+        /* height: 50px; */
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        /* align-items: center; */
+        font-size: 1.3rem;
+        font-family: 'sen-bold';
+        line-height: 0px;
+    }
+
+    /* <---------------- product-information ---------------- */
+    .product-information{
+        border: 2px solid #5b5e62c0;
+        border-radius: 7px;
+        margin: 20px 10px;
+        padding: 20px 20px;
+        display: flex;
+        flex-direction: column;
+    }
+    .pi-first-row{
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        height: 40px;
+    }
+    .Refurbished{
+        font-family: 'sen-bold';
+        font-size: 1.3rem;
+    }
+    .price-row{
+        display: flex;
+        font-size: 2.5rem;
+        gap: 10px;
+        margin-top: 15px;
+    }
+    .price-row p{
+        margin: 0;
+    }
+    .price-row p:first-child{
+        color: red;
+        font-family: 'segoe ui';
+        font-size: 2.4rem;
+    }
+    .delivery{
+        margin-top: 40px;
+        font-size: 1.4rem;
+        display: flex;
+        flex-direction: column;
+        gap: 20px;
+    }
+    .deliver-icon{
+        display: flex;
+        height: 30px;
+        align-items: center;
+        gap: 10px;
+        margin-top: 20px;
+    }
+    .stock{
+        color: green;
+        margin-top: 40px;
+        font-size: 1.4rem;
+        /* margin-left: 20px; */
+    }
+    .quantity-container{
+        display: flex;
+        justify-content: space-between;
+        margin-top: 30px;
+        font-size: 1.6rem;
+        border: 2px solid grey;
+        border-radius: 10px;
+        overflow: hidden;
+        padding: 10px;
+        cursor: pointer;
+    }
+    #quantity{
+        border: none;
+    }
+    .button-container{
+        margin-top: 50px;
+        margin-bottom: 20px;
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        gap: 20px;
+    }
+    .button-container button{
+        border: none;
+        width: 80%;
+        padding: 20px;
+        font-size: 1.4rem;
+        border-radius: 40px;
+        background-color: orange;
+        font-family: 'sen-medium';
+        cursor: pointer;
+    }
+    .button-container button:first-child{
+        background-color: rgb(255, 255, 0);
+    }
+}
+
